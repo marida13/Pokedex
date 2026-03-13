@@ -1,0 +1,32 @@
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.silkscreen-bold {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.botones {
+    background-color: rgb(33, 124, 198);
+    color: whitesmoke;
+    font-size: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+}
+
+a {
+    color: black;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
