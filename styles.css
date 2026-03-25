@@ -15,6 +15,23 @@
     color: whitesmoke;
     font-size: 15px;
 }
+/* Cambios del menú para que cambien cuando pasa el ratón en función de la opción (no tocar)*/
+#botonCind:hover {
+    color: rgb(132, 2, 26);
+    font-size: 20px;
+}
+#botonGeng:hover {
+    color: rgb(54, 2, 63);
+    font-size: 20px;
+}
+#botonMew:hover {
+    color: rgb(232, 186, 225);
+    font-size: 20px;
+}
+#botonRay:hover {
+    color: rgb(133, 226, 169);
+    font-size: 20px;
+}
 
 h1 {
     text-align: center;
