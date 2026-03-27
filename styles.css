@@ -1,3 +1,7 @@
+@media (max-width: 720px) {
+    img { width: 50%; }
+}
+
 .silkscreen-regular {
   font-family: "Silkscreen", sans-serif;
   font-weight: 400;
@@ -13,8 +17,9 @@
 .botones {
     background-color: rgb(33, 124, 198);
     color: whitesmoke;
-    font-size: 15px;
+    font-size: 30px;
 }
+
 /* Cambios del menú para que cambien cuando pasa el ratón en función de la opción (no tocar)*/
 #botonCind:hover {
     color: rgb(132, 2, 26);
@@ -32,6 +37,16 @@
     color: rgb(133, 226, 169);
     font-size: 20px;
 }
+/* -------------------------------------------------------------------------------------------*/
+
+.infpokemon {
+    display: inline-block;
+}
+
+.evoluciones {
+    display: flex;
+    justify-content: center;
+}
 
 h1 {
     text-align: center;
@@ -44,6 +59,11 @@ a {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    width: 300px;
+    height: auto
 }
 
 
